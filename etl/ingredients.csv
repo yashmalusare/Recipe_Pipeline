@@ -1,0 +1,130 @@
+ingredient_id,recipe_id,name,quantity,unit
+i1,r_ukadiche_modak_001,Rice flour,2,cups
+i2,r_ukadiche_modak_001,Fresh grated coconut,1.5,cups
+i3,r_ukadiche_modak_001,Jaggery,1,cup
+i4,r_ukadiche_modak_001,Ghee,1,tbsp
+i5,r_ukadiche_modak_001,Cardamom powder,0.5,tsp
+i6,r_ukadiche_modak_001,Water,2.5,cups
+i7,r_ukadiche_modak_001,Salt,1,pinch
+c9bd6429-5008-4d0c-bfde-58eaa8d682c5,syn_rec_1,Bell pepper,0.5,ml
+ed541df5-7f24-463c-8e6a-c9341856038b,syn_rec_1,Pork,1,pcs
+f94200ea-9487-40bb-b5fa-73fba2d4cbfe,syn_rec_1,Chicken,3,pcs
+afed8eae-4c87-4363-b3ba-b501643b9263,syn_rec_1,Turmeric,0.5,pcs
+cd40dc59-17d8-45cf-adcf-7de34d648a34,syn_rec_1,Chili powder,1.5,tbsp
+04267124-1ea7-48d8-862a-f08f3c101686,syn_rec_1,Ginger,3,pcs
+3eea503d-6c56-4bfd-921a-6c89946ef7fa,syn_rec_10,All-purpose flour,3,tsp
+f69e348f-3874-4671-8a55-32004938b2ff,syn_rec_10,Onion,1,tbsp
+eca87822-b872-421a-b528-7241e533db63,syn_rec_10,Wheat flour,3,tsp
+1d9c1d15-a7d6-4e69-8b36-7e3016291ab4,syn_rec_10,Coconut milk,3,pcs
+ad3ab8a2-00f1-4f16-bf2b-ccb0ce935249,syn_rec_10,Cream,3,tsp
+23ea4676-643d-4432-b7a7-a3facd58baca,syn_rec_10,Pasta,1.5,ml
+8d5866ac-1c6a-4d17-a7eb-b4affebe3553,syn_rec_11,Olive oil,100,g
+01ad6bdf-9e70-4301-a610-662ab6ef044b,syn_rec_11,Beef,1.5,tbsp
+4c5fa716-d142-406b-a397-9baee627d726,syn_rec_11,Wheat flour,1.5,ml
+211163be-3038-4219-acef-dffdc7001ec3,syn_rec_11,Butter,1.5,g
+b9b01609-0b35-4da1-a98a-b2790a2c401d,syn_rec_11,All-purpose flour,3,cup
+ea6aa855-3b46-41d0-b053-6d2ad7f43889,syn_rec_11,Coconut,3,tbsp
+c6d23baf-765c-4c71-935d-6f441f5a9dd9,syn_rec_11,Jaggery,100,g
+335260c0-8911-409a-8168-0287c8e821db,syn_rec_11,Garlic,1,tbsp
+d3a9f03f-7b25-4047-ba56-979e677b749f,syn_rec_12,Coconut milk,1,tsp
+4d204e57-e46e-4305-a252-ca98c9e6819a,syn_rec_12,Rice,1.5,cup
+7a2f1ffc-15c4-40d8-891f-b51d3dca6201,syn_rec_12,Turmeric,1,ml
+6f16ffda-426a-4800-b2a5-bdd2d52b4c1c,syn_rec_12,Rice flour,0.5,pcs
+8e18e89c-b939-4753-9f9b-39d1c899aafe,syn_rec_12,All-purpose flour,2,tsp
+d56186c5-9640-4a2b-8d13-14abdbb3bf11,syn_rec_13,Bell pepper,1,ml
+5c5e09fd-b19f-4f6c-8b98-1fa51234db99,syn_rec_13,Eggs,3,g
+52208234-83e7-433c-9a1b-91f7efbf7084,syn_rec_13,Tomato,2,ml
+03041d09-9645-4225-9527-7906225ba01b,syn_rec_13,Ghee,1,pcs
+839bbf20-73c4-43f8-b0fe-443e6ba22c7d,syn_rec_14,Coconut milk,0.5,cup
+cf183b59-7279-44e7-b109-520e11442cda,syn_rec_14,Chicken,100,g
+d4b56054-060a-47ff-b528-25a47f00818e,syn_rec_14,Bell pepper,100,g
+32147313-c19d-4847-9262-40f30a397157,syn_rec_14,Milk,1,tbsp
+5a8b32c2-7f11-4406-90f8-c0e4abf5a66a,syn_rec_14,Coconut,100,g
+27ea53e6-bdb3-41d0-ae1b-483d7d63945f,syn_rec_14,Jaggery,0.5,pcs
+c90b51b7-278b-4b10-9983-9a1f89272335,syn_rec_14,Pork,1.5,tsp
+2bbf1bd0-3299-470b-82f2-214a3cb18884,syn_rec_14,Garlic,0.5,pcs
+352ed915-8a1c-4fa9-a678-2b759c8696d2,syn_rec_15,Jaggery,100,g
+84f2dce4-4840-473b-8d85-8a56da6eab3d,syn_rec_15,Beef,1,cup
+a754d526-118e-46a5-85ce-0e6d470eac42,syn_rec_15,Coconut,1.5,pcs
+57b2b173-c58e-467d-9f30-75b569f393bd,syn_rec_15,Onion,3,g
+144ea238-260f-45c0-ab4c-0f541b557e50,syn_rec_15,Ginger,2,ml
+65bfce11-bef4-4b02-8459-3e38f8cdb887,syn_rec_15,Vinegar,3,pcs
+786af9ef-4171-4433-a4b2-e291badc1d8c,syn_rec_15,Wheat flour,100,g
+6f796fca-cd3f-4195-83e7-9944eeabaa8b,syn_rec_15,Cinnamon,1,g
+9e016f9e-15a4-48c0-add8-b6fc648e0553,syn_rec_16,Garlic,1.5,tsp
+cf1c56fb-59a2-47c2-b2cd-b99d952bb184,syn_rec_16,Rice,0.5,ml
+bf8171c8-e8ce-4087-891b-b9ab21584020,syn_rec_16,Salt,0.5,tsp
+1c204e5b-8d2a-456c-8aca-d0634a39a71e,syn_rec_16,Eggs,3,tbsp
+70653604-b3ab-413e-9c27-895260b9b094,syn_rec_16,Vinegar,0.5,pcs
+ad6d12ec-4d4e-4c3d-87c4-b898a6742faf,syn_rec_16,Rice flour,1.5,tbsp
+d73dc983-566f-4441-bfa5-3dcd822b3a0f,syn_rec_17,Chili powder,100,g
+c19134be-af1f-454e-aa7b-a205bf37d01e,syn_rec_17,Coriander,1.5,tbsp
+c4ae6056-f056-4cab-96f3-cbaa831d5747,syn_rec_17,All-purpose flour,0.5,pcs
+9ef9133d-f9f0-4199-9d46-2e9d54a7242c,syn_rec_17,Ghee,1.5,g
+0eaa8ca2-50dc-4b8d-b710-04516e5c5c1b,syn_rec_18,Cumin,0.5,tbsp
+276b11d9-aa2d-4b49-baec-04fc9a6e1a03,syn_rec_18,Lemon,1.5,tsp
+76d184fa-6755-4164-a553-491e9b802d00,syn_rec_18,Cream,100,g
+190ae726-87fc-4724-ba3a-6531ac58962e,syn_rec_18,Coconut milk,1.5,tsp
+e42d485c-8b0b-4690-bdeb-7ace4ec6a905,syn_rec_18,Cardamom,1,ml
+3ec37418-1392-4d14-a307-9aabcbaf4c8a,syn_rec_19,Eggs,3,pcs
+96545a95-6d69-4f12-80bb-85b16a80f8f4,syn_rec_19,Wheat flour,0.5,cup
+391444ef-d99d-42d5-8a5c-528d315e13bf,syn_rec_19,Pasta,3,pcs
+9cb842e2-9327-49e7-be88-28384114e9ac,syn_rec_19,Fish sauce,1,cup
+36d5a4a4-5ace-4427-8392-d00aed583c6f,syn_rec_19,Jaggery,0.5,tsp
+ba1bb2c9-4fa7-4981-b9e4-a7daff47799f,syn_rec_19,Beef,2,g
+22774d6a-dc5c-4067-aafd-48e50943a520,syn_rec_19,Chili powder,3,pcs
+1aeb92c0-4a30-4d56-8de1-af36f5e34381,syn_rec_19,Vinegar,2,g
+8129908b-9b0c-4214-ab9f-c1c6503e3663,syn_rec_2,Eggs,0.5,tsp
+4da03749-2e33-47df-8f10-fcd749a45842,syn_rec_2,Turmeric,3,tbsp
+e7000135-d9bc-43cc-935e-6c6e1ccfe796,syn_rec_2,Fish sauce,3,tsp
+1122d100-d86a-461c-a6ac-f4bfcabc3a4d,syn_rec_2,Ginger,100,g
+566d26f1-5f65-42a2-998e-293a3f050bda,syn_rec_2,Chicken,2,cup
+7cb2b83b-5292-4be7-80d1-d6c2738c251c,syn_rec_20,Ginger,0.5,tbsp
+45de5c39-c98d-4a6d-ae7b-d734ce1fe0f2,syn_rec_20,Oregano,0.5,tbsp
+85cdd1e4-5a00-4f58-9dd3-d124d6ea180a,syn_rec_20,Coriander,2,tsp
+fd503896-0af5-47eb-b013-ceee4989f44a,syn_rec_20,Coconut milk,1,pcs
+73fd72fe-cf49-44f0-aa37-85942480b3b4,syn_rec_20,Cardamom,3,cup
+611d13d1-2867-4efe-84c3-e30784eaf41f,syn_rec_20,Coconut,3,tsp
+9bedbf39-8a76-4982-af42-1ff851df2259,syn_rec_20,Chili powder,2,pcs
+b9a16ae3-8c9a-45a1-b3d8-0a9c36e423a4,syn_rec_20,Eggs,100,g
+ef22224c-eaae-421c-8b95-fb01d76efeec,syn_rec_3,Beef,3,cup
+3b4212fe-ba9a-46d0-b6f0-af0d4b6aa1e7,syn_rec_3,Eggs,1.5,tsp
+1dc8e562-d0b7-477e-bb14-ae7df7be939a,syn_rec_3,Cardamom,0.5,tsp
+708917a2-14fd-4783-bf93-adfb7f56ee02,syn_rec_3,Rice,3,tbsp
+0cdfbe5e-3a28-499d-a912-a5c4c66f7d23,syn_rec_3,Olive oil,1.5,cup
+2d272522-5098-4732-a106-90a0f407a9aa,syn_rec_3,Coriander,2,ml
+d7ae4e8f-c038-4287-aadc-19e53746a51b,syn_rec_4,Cumin,3,tbsp
+1c000d56-4cbb-4a96-bee7-3d038ef69114,syn_rec_4,Chicken,1,g
+d53ce969-a013-4f0a-ac50-d0ccf11f499f,syn_rec_4,Coconut milk,100,g
+8e7ec9a6-c043-4f1f-b70e-456c57e9da1a,syn_rec_4,Eggs,1.5,g
+02e07c5d-3d6a-4cee-b28d-0f37c33c2534,syn_rec_4,Lemon,2,tbsp
+005c1ca7-e286-42f6-98ea-453ff3174021,syn_rec_4,Cream,1.5,g
+11ff5d17-d202-44ed-80e7-7bb6acbc815e,syn_rec_5,Chili powder,2,cup
+fca21fb2-7711-4bdb-bc03-8d929c812b50,syn_rec_5,Coriander,1,tbsp
+67cf206a-13d3-41c5-b426-2cd527563c32,syn_rec_5,Cardamom,0.5,tbsp
+7fa5ef1b-7635-4a24-92c2-e62446e7b9c9,syn_rec_5,Cinnamon,0.5,pcs
+8ba42378-472c-4863-a5f5-2f6234d3530c,syn_rec_6,Cream,100,g
+e5eeb73c-3f08-41dd-9f09-5b3165164130,syn_rec_6,Chili powder,2,ml
+433d034a-4dff-4009-9a67-0dd6405d4659,syn_rec_6,Garlic,100,g
+f3edbf09-0e80-466b-b669-007ee7c14d9c,syn_rec_6,Lemon,100,g
+cf423a85-a825-4355-aad1-853eff3f18dd,syn_rec_6,Coconut,1,pcs
+23be5405-5feb-4f49-8bc0-41b1747aadf7,syn_rec_6,Vinegar,100,g
+62e6b157-b019-43be-bfe8-105c5a9e4e1d,syn_rec_7,Tomato,1.5,tbsp
+4c288a37-eeef-405b-b0f1-f34432d2239e,syn_rec_7,Cardamom,1.5,pcs
+f30bc6fb-fe58-40bd-8f99-385394b3ba63,syn_rec_7,Cheese,2,pcs
+7719b8ff-6fd4-49b4-8138-54dc659af07b,syn_rec_7,Milk,0.5,tsp
+e4eed29a-46b7-4b1c-a768-ed1d9fbbeea9,syn_rec_7,Garlic,1,g
+d0621ec3-8cb2-42a3-bb6c-ec955d604b94,syn_rec_7,Soy sauce,100,g
+e307310e-2dc5-4403-b5bc-4884d26b5451,syn_rec_8,Ginger,100,g
+f9406a52-deb9-41dc-8036-af3263dca118,syn_rec_8,Ghee,3,ml
+59d5e0ac-852c-473d-8ebd-dc81591124c6,syn_rec_8,Rice flour,1.5,g
+0331dff1-77bc-40f3-acef-7022d28e0647,syn_rec_8,Turmeric,2,tbsp
+4efa01c3-2046-4974-a9ce-d7d215976e84,syn_rec_8,Sugar,1,ml
+6080f9d7-1964-426b-9254-03904a39dc33,syn_rec_8,Oregano,2,ml
+999b7ef9-9709-41d0-b9b4-cda6c1bd6133,syn_rec_8,Noodles,1,ml
+885923ce-0baf-493b-a559-eb4dc4315905,syn_rec_8,Tomato,0.5,tbsp
+3908dfd9-2159-4120-8a42-af700e34f45e,syn_rec_9,Coconut milk,1.5,cup
+9237a420-603a-44d8-af08-0910549383a8,syn_rec_9,Pork,100,g
+70a987dc-5fe0-483e-acff-28bd3529a859,syn_rec_9,Bell pepper,3,cup
+afb37463-1208-448c-a158-bbebca28d6af,syn_rec_9,Cheese,3,ml
+d64fd16e-094d-4847-befd-47254e3e4f88,syn_rec_9,Tomato,3,ml

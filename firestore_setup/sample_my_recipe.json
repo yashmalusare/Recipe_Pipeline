@@ -1,0 +1,43 @@
+{
+  "recipe_id": "r_ukadiche_modak_001",
+  "title": "Ukadiche Modak",
+  "description": "Traditional Maharashtrian steamed sweet dumplings made with rice flour and coconut-jaggery filling.",
+  "servings": 10,
+  "prep_time_min": 25,
+  "cook_time_min": 20,
+  "difficulty": "Medium",
+  "ingredients": [
+    { "ingredient_id": "i1", "name": "Rice flour", "quantity": "2", "unit": "cups" },
+    { "ingredient_id": "i2", "name": "Fresh grated coconut", "quantity": "1.5", "unit": "cups" },
+    { "ingredient_id": "i3", "name": "Jaggery", "quantity": "1", "unit": "cup" },
+    { "ingredient_id": "i4", "name": "Ghee", "quantity": "1", "unit": "tbsp" },
+    { "ingredient_id": "i5", "name": "Cardamom powder", "quantity": "0.5", "unit": "tsp" },
+    { "ingredient_id": "i6", "name": "Water", "quantity": "2.5", "unit": "cups" },
+    { "ingredient_id": "i7", "name": "Salt", "quantity": "1", "unit": "pinch" }
+  ],
+  "steps": [
+    {
+      "step_no": 1,
+      "text": "Place a 24 cm non-stick pan on left stove burner. Turn gas to LOW. Add 1.5 cups coconut and 1 cup jaggery. Stir continuously using a wooden spatula until the jaggery melts fully. Add 1/2 tsp cardamom and mix for 30 seconds. Turn off gas. Transfer mixture to a 1L steel bowl kept 30 cm away from stove using heat-resistant spatula. Let cool for 10 minutes.",
+      "estimated_min": 10
+    },
+    {
+      "step_no": 2,
+      "text": "Place a 2L kadhai on right stove burner. Turn gas to MEDIUM. Pour 2.5 cups water and heat until tiny bubbles appear. Add 1 tbsp ghee and 1 pinch salt. Reduce to LOW. Slowly add 2 cups rice flour while stirring continuously. When dough forms, turn off gas. Transfer dough to a 2L mixing bowl using silicone spatula. Cover with a plate for 2 minutes. Then knead dough with wet hands until smooth.",
+      "estimated_min": 8
+    },
+    {
+      "step_no": 3,
+      "text": "Grease palms with 1/4 tsp ghee. Take a 40g dough ball and shape into a cup 3–4mm thick. Add 1–1.5 tsp coconut filling. Make 6–10 pleats by pinching edges. Bring pleats together to seal modak. Place modaks on a greased 9-inch steel plate leaving 1 inch spacing.",
+      "estimated_min": 10
+    },
+    {
+      "step_no": 4,
+      "text": "Pour 1–1.5 cups water into a 3L steamer base. Place steamer stand above water. Line steamer plate with banana leaf or grease with ghee. Arrange modaks with spacing. Close lid tightly. Turn gas to MEDIUM and steam for 10–12 minutes. Wait 1 minute, then open lid safely. Remove modaks using tongs.",
+      "estimated_min": 12
+    }
+  ],
+  "tags": ["maharashtrian", "festival", "sweet", "steam"],
+  "created_at": "2025-11-20T09:00:00+05:30",
+  "author_id": "user_yash"
+}

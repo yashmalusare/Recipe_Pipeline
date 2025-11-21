@@ -1,0 +1,15 @@
+# Python Bytecode
+__pycache__/
+*.pyc
+
+# Virtual environment
+recipe/
+
+# VS Code settings
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Firestore service account credentials
+firestore_setup/sva.json

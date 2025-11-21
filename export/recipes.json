@@ -1,0 +1,1977 @@
+[
+  {
+    "servings": 10,
+    "ingredients": [
+      {
+        "quantity": "2",
+        "unit": "cups",
+        "ingredient_id": "i1",
+        "name": "Rice flour"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "cups",
+        "ingredient_id": "i2",
+        "name": "Fresh grated coconut"
+      },
+      {
+        "quantity": "1",
+        "unit": "cup",
+        "ingredient_id": "i3",
+        "name": "Jaggery"
+      },
+      {
+        "quantity": "1",
+        "unit": "tbsp",
+        "ingredient_id": "i4",
+        "name": "Ghee"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tsp",
+        "ingredient_id": "i5",
+        "name": "Cardamom powder"
+      },
+      {
+        "quantity": "2.5",
+        "unit": "cups",
+        "ingredient_id": "i6",
+        "name": "Water"
+      },
+      {
+        "quantity": "1",
+        "unit": "pinch",
+        "ingredient_id": "i7",
+        "name": "Salt"
+      }
+    ],
+    "tags": [
+      "maharashtrian",
+      "festival",
+      "sweet",
+      "steam"
+    ],
+    "description": "Traditional Maharashtrian steamed sweet dumplings made with rice flour and coconut-jaggery filling.",
+    "created_at": "2025-11-20T09:00:00+05:30",
+    "prep_time_min": 25,
+    "title": "Ukadiche Modak",
+    "steps": [
+      {
+        "text": "Place a 24 cm non-stick pan on left stove burner. Turn gas to LOW. Add 1.5 cups coconut and 1 cup jaggery. Stir continuously using a wooden spatula until the jaggery melts fully. Add 1/2 tsp cardamom and mix for 30 seconds. Turn off gas. Transfer mixture to a 1L steel bowl kept 30 cm away from stove using heat-resistant spatula. Let cool for 10 minutes.",
+        "step_no": 1,
+        "estimated_min": 10
+      },
+      {
+        "text": "Place a 2L kadhai on right stove burner. Turn gas to MEDIUM. Pour 2.5 cups water and heat until tiny bubbles appear. Add 1 tbsp ghee and 1 pinch salt. Reduce to LOW. Slowly add 2 cups rice flour while stirring continuously. When dough forms, turn off gas. Transfer dough to a 2L mixing bowl using silicone spatula. Cover with a plate for 2 minutes. Then knead dough with wet hands until smooth.",
+        "step_no": 2,
+        "estimated_min": 8
+      },
+      {
+        "text": "Grease palms with 1/4 tsp ghee. Take a 40g dough ball and shape into a cup 3–4mm thick. Add 1–1.5 tsp coconut filling. Make 6–10 pleats by pinching edges. Bring pleats together to seal modak. Place modaks on a greased 9-inch steel plate leaving 1 inch spacing.",
+        "step_no": 3,
+        "estimated_min": 10
+      },
+      {
+        "text": "Pour 1–1.5 cups water into a 3L steamer base. Place steamer stand above water. Line steamer plate with banana leaf or grease with ghee. Arrange modaks with spacing. Close lid tightly. Turn gas to MEDIUM and steam for 10–12 minutes. Wait 1 minute, then open lid safely. Remove modaks using tongs.",
+        "step_no": 4,
+        "estimated_min": 12
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 20,
+    "recipe_id": "r_ukadiche_modak_001",
+    "author_id": "user_yash"
+  },
+  {
+    "servings": 3,
+    "ingredients": [
+      {
+        "quantity": "0.5",
+        "unit": "ml",
+        "ingredient_id": "c9bd6429-5008-4d0c-bfde-58eaa8d682c5",
+        "name": "Bell pepper"
+      },
+      {
+        "quantity": "1",
+        "unit": "pcs",
+        "ingredient_id": "ed541df5-7f24-463c-8e6a-c9341856038b",
+        "name": "Pork"
+      },
+      {
+        "quantity": "3",
+        "unit": "pcs",
+        "ingredient_id": "f94200ea-9487-40bb-b5fa-73fba2d4cbfe",
+        "name": "Chicken"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "pcs",
+        "ingredient_id": "afed8eae-4c87-4363-b3ba-b501643b9263",
+        "name": "Turmeric"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tbsp",
+        "ingredient_id": "cd40dc59-17d8-45cf-adcf-7de34d648a34",
+        "name": "Chili powder"
+      },
+      {
+        "quantity": "3",
+        "unit": "pcs",
+        "ingredient_id": "04267124-1ea7-48d8-862a-f08f3c101686",
+        "name": "Ginger"
+      }
+    ],
+    "tags": [
+      "breakfast",
+      "dinner"
+    ],
+    "description": "Classic Margherita Pizza — auto-generated detailed recipe for testing.",
+    "created_at": "2025-10-08T06:46:57.990737Z",
+    "prep_time_min": 19,
+    "title": "Classic Margherita Pizza",
+    "steps": [
+      {
+        "text": "Place the baking tray (30x20 cm) on the stove and center it. Turn gas to MEDIUM flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 1,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 2,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 3,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 4,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 5,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 8
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 7,
+        "estimated_min": 11
+      }
+    ],
+    "difficulty": "Hard",
+    "cook_time_min": 28,
+    "recipe_id": "syn_rec_1",
+    "author_id": "user_8"
+  },
+  {
+    "servings": 5,
+    "ingredients": [
+      {
+        "quantity": "3",
+        "unit": "tsp",
+        "ingredient_id": "3eea503d-6c56-4bfd-921a-6c89946ef7fa",
+        "name": "All-purpose flour"
+      },
+      {
+        "quantity": "1",
+        "unit": "tbsp",
+        "ingredient_id": "f69e348f-3874-4671-8a55-32004938b2ff",
+        "name": "Onion"
+      },
+      {
+        "quantity": "3",
+        "unit": "tsp",
+        "ingredient_id": "eca87822-b872-421a-b528-7241e533db63",
+        "name": "Wheat flour"
+      },
+      {
+        "quantity": "3",
+        "unit": "pcs",
+        "ingredient_id": "1d9c1d15-a7d6-4e69-8b36-7e3016291ab4",
+        "name": "Coconut milk"
+      },
+      {
+        "quantity": "3",
+        "unit": "tsp",
+        "ingredient_id": "ad3ab8a2-00f1-4f16-bf2b-ccb0ce935249",
+        "name": "Cream"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "ml",
+        "ingredient_id": "23ea4676-643d-4432-b7a7-a3facd58baca",
+        "name": "Pasta"
+      }
+    ],
+    "tags": [
+      "comfort"
+    ],
+    "description": "Spanish Tortilla — auto-generated detailed recipe for testing.",
+    "created_at": "2025-02-20T06:46:57.991739Z",
+    "prep_time_min": 14,
+    "title": "Spanish Tortilla",
+    "steps": [
+      {
+        "text": "Place the wooden spatula (medium) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 12
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 5
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 6,
+        "estimated_min": 2
+      }
+    ],
+    "difficulty": "Hard",
+    "cook_time_min": 21,
+    "recipe_id": "syn_rec_10",
+    "author_id": "user_2"
+  },
+  {
+    "servings": 5,
+    "ingredients": [
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "8d5866ac-1c6a-4d17-a7eb-b4affebe3553",
+        "name": "Olive oil"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tbsp",
+        "ingredient_id": "01ad6bdf-9e70-4301-a610-662ab6ef044b",
+        "name": "Beef"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "ml",
+        "ingredient_id": "4c5fa716-d142-406b-a397-9baee627d726",
+        "name": "Wheat flour"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "g",
+        "ingredient_id": "211163be-3038-4219-acef-dffdc7001ec3",
+        "name": "Butter"
+      },
+      {
+        "quantity": "3",
+        "unit": "cup",
+        "ingredient_id": "b9b01609-0b35-4da1-a98a-b2790a2c401d",
+        "name": "All-purpose flour"
+      },
+      {
+        "quantity": "3",
+        "unit": "tbsp",
+        "ingredient_id": "ea6aa855-3b46-41d0-b053-6d2ad7f43889",
+        "name": "Coconut"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "c6d23baf-765c-4c71-935d-6f441f5a9dd9",
+        "name": "Jaggery"
+      },
+      {
+        "quantity": "1",
+        "unit": "tbsp",
+        "ingredient_id": "335260c0-8911-409a-8168-0287c8e821db",
+        "name": "Garlic"
+      }
+    ],
+    "tags": [
+      "dessert",
+      "comfort"
+    ],
+    "description": "Pancakes with Maple Syrup — auto-generated detailed recipe for testing.",
+    "created_at": "2024-12-31T06:46:57.991739Z",
+    "prep_time_min": 17,
+    "title": "Pancakes with Maple Syrup",
+    "steps": [
+      {
+        "text": "Place the large kadhai (3 L) on the stove and center it. Turn gas to LOW flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the large kadhai. mixing/baking using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 5,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 6,
+        "estimated_min": 7
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 7,
+        "estimated_min": 8
+      }
+    ],
+    "difficulty": "Easy",
+    "cook_time_min": 26,
+    "recipe_id": "syn_rec_11",
+    "author_id": "user_40"
+  },
+  {
+    "servings": 4,
+    "ingredients": [
+      {
+        "quantity": "1",
+        "unit": "tsp",
+        "ingredient_id": "d3a9f03f-7b25-4047-ba56-979e677b749f",
+        "name": "Coconut milk"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "cup",
+        "ingredient_id": "4d204e57-e46e-4305-a252-ca98c9e6819a",
+        "name": "Rice"
+      },
+      {
+        "quantity": "1",
+        "unit": "ml",
+        "ingredient_id": "7a2f1ffc-15c4-40d8-891f-b51d3dca6201",
+        "name": "Turmeric"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "pcs",
+        "ingredient_id": "6f16ffda-426a-4800-b2a5-bdd2d52b4c1c",
+        "name": "Rice flour"
+      },
+      {
+        "quantity": "2",
+        "unit": "tsp",
+        "ingredient_id": "8e18e89c-b939-4753-9f9b-39d1c899aafe",
+        "name": "All-purpose flour"
+      }
+    ],
+    "tags": [
+      "dinner",
+      "international"
+    ],
+    "description": "French Omelette — auto-generated detailed recipe for testing.",
+    "created_at": "2025-05-06T06:46:57.991739Z",
+    "prep_time_min": 12,
+    "title": "French Omelette",
+    "steps": [
+      {
+        "text": "Place the wooden spatula (medium) on the stove and center it. Turn gas to LOW flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 2,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 2
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 4,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 5,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 3
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 6
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 19,
+    "recipe_id": "syn_rec_12",
+    "author_id": "user_33"
+  },
+  {
+    "servings": 6,
+    "ingredients": [
+      {
+        "quantity": "1",
+        "unit": "ml",
+        "ingredient_id": "d56186c5-9640-4a2b-8d13-14abdbb3bf11",
+        "name": "Bell pepper"
+      },
+      {
+        "quantity": "3",
+        "unit": "g",
+        "ingredient_id": "5c5e09fd-b19f-4f6c-8b98-1fa51234db99",
+        "name": "Eggs"
+      },
+      {
+        "quantity": "2",
+        "unit": "ml",
+        "ingredient_id": "52208234-83e7-433c-9a1b-91f7efbf7084",
+        "name": "Tomato"
+      },
+      {
+        "quantity": "1",
+        "unit": "pcs",
+        "ingredient_id": "03041d09-9645-4225-9527-7906225ba01b",
+        "name": "Ghee"
+      }
+    ],
+    "tags": [
+      "breakfast",
+      "dessert",
+      "lunch"
+    ],
+    "description": "Chicken Biryani — auto-generated detailed recipe for testing.",
+    "created_at": "2025-02-03T06:46:57.991739Z",
+    "prep_time_min": 11,
+    "title": "Chicken Biryani",
+    "steps": [
+      {
+        "text": "Place the saucepan (2 L) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 1,
+        "estimated_min": 2
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 4,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the measuring cup. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 9
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 6,
+        "estimated_min": 9
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 16,
+    "recipe_id": "syn_rec_13",
+    "author_id": "user_7"
+  },
+  {
+    "servings": 1,
+    "ingredients": [
+      {
+        "quantity": "0.5",
+        "unit": "cup",
+        "ingredient_id": "839bbf20-73c4-43f8-b0fe-443e6ba22c7d",
+        "name": "Coconut milk"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "cf183b59-7279-44e7-b109-520e11442cda",
+        "name": "Chicken"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "d4b56054-060a-47ff-b528-25a47f00818e",
+        "name": "Bell pepper"
+      },
+      {
+        "quantity": "1",
+        "unit": "tbsp",
+        "ingredient_id": "32147313-c19d-4847-9262-40f30a397157",
+        "name": "Milk"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "5a8b32c2-7f11-4406-90f8-c0e4abf5a66a",
+        "name": "Coconut"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "pcs",
+        "ingredient_id": "27ea53e6-bdb3-41d0-ae1b-483d7d63945f",
+        "name": "Jaggery"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tsp",
+        "ingredient_id": "c90b51b7-278b-4b10-9983-9a1f89272335",
+        "name": "Pork"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "pcs",
+        "ingredient_id": "2bbf1bd0-3299-470b-82f2-214a3cb18884",
+        "name": "Garlic"
+      }
+    ],
+    "tags": [
+      "quick"
+    ],
+    "description": "Veggie Burrito — auto-generated detailed recipe for testing.",
+    "created_at": "2024-12-18T06:46:57.991739Z",
+    "prep_time_min": 13,
+    "title": "Veggie Burrito",
+    "steps": [
+      {
+        "text": "Place the measuring cup (250 ml) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 1,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 4,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 12
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 6,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 7,
+        "estimated_min": 7
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 8,
+        "estimated_min": 1
+      }
+    ],
+    "difficulty": "Easy",
+    "cook_time_min": 20,
+    "recipe_id": "syn_rec_14",
+    "author_id": "user_38"
+  },
+  {
+    "servings": 4,
+    "ingredients": [
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "352ed915-8a1c-4fa9-a678-2b759c8696d2",
+        "name": "Jaggery"
+      },
+      {
+        "quantity": "1",
+        "unit": "cup",
+        "ingredient_id": "84f2dce4-4840-473b-8d85-8a56da6eab3d",
+        "name": "Beef"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "pcs",
+        "ingredient_id": "a754d526-118e-46a5-85ce-0e6d470eac42",
+        "name": "Coconut"
+      },
+      {
+        "quantity": "3",
+        "unit": "g",
+        "ingredient_id": "57b2b173-c58e-467d-9f30-75b569f393bd",
+        "name": "Onion"
+      },
+      {
+        "quantity": "2",
+        "unit": "ml",
+        "ingredient_id": "144ea238-260f-45c0-ab4c-0f541b557e50",
+        "name": "Ginger"
+      },
+      {
+        "quantity": "3",
+        "unit": "pcs",
+        "ingredient_id": "65bfce11-bef4-4b02-8459-3e38f8cdb887",
+        "name": "Vinegar"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "786af9ef-4171-4433-a4b2-e291badc1d8c",
+        "name": "Wheat flour"
+      },
+      {
+        "quantity": "1",
+        "unit": "g",
+        "ingredient_id": "6f796fca-cd3f-4195-83e7-9944eeabaa8b",
+        "name": "Cinnamon"
+      }
+    ],
+    "tags": [
+      "vegetarian",
+      "dessert",
+      "lunch"
+    ],
+    "description": "Sushi Rolls — auto-generated detailed recipe for testing.",
+    "created_at": "2025-04-17T06:46:57.991739Z",
+    "prep_time_min": 10,
+    "title": "Sushi Rolls",
+    "steps": [
+      {
+        "text": "Place the saucepan (2 L) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 1,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 3,
+        "estimated_min": 2
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 3
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 5,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 4
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 7,
+        "estimated_min": 3
+      }
+    ],
+    "difficulty": "Hard",
+    "cook_time_min": 16,
+    "recipe_id": "syn_rec_15",
+    "author_id": "user_5"
+  },
+  {
+    "servings": 6,
+    "ingredients": [
+      {
+        "quantity": "1.5",
+        "unit": "tsp",
+        "ingredient_id": "9e016f9e-15a4-48c0-add8-b6fc648e0553",
+        "name": "Garlic"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "ml",
+        "ingredient_id": "cf1c56fb-59a2-47c2-b2cd-b99d952bb184",
+        "name": "Rice"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tsp",
+        "ingredient_id": "bf8171c8-e8ce-4087-891b-b9ab21584020",
+        "name": "Salt"
+      },
+      {
+        "quantity": "3",
+        "unit": "tbsp",
+        "ingredient_id": "1c204e5b-8d2a-456c-8aca-d0634a39a71e",
+        "name": "Eggs"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "pcs",
+        "ingredient_id": "70653604-b3ab-413e-9c27-895260b9b094",
+        "name": "Vinegar"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tbsp",
+        "ingredient_id": "ad6d12ec-4d4e-4c3d-87c4-b898a6742faf",
+        "name": "Rice flour"
+      }
+    ],
+    "tags": [
+      "breakfast"
+    ],
+    "description": "Chocolate Brownies — auto-generated detailed recipe for testing.",
+    "created_at": "2025-07-21T06:46:57.991739Z",
+    "prep_time_min": 21,
+    "title": "Chocolate Brownies",
+    "steps": [
+      {
+        "text": "Place the large kadhai (3 L) on the stove and center it. Turn gas to MEDIUM flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 1,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. mixing/baking using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 12
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 5,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 2
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 8,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 9,
+        "estimated_min": 4
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 10,
+        "estimated_min": 11
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 31,
+    "recipe_id": "syn_rec_16",
+    "author_id": "user_42"
+  },
+  {
+    "servings": 2,
+    "ingredients": [
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "d73dc983-566f-4441-bfa5-3dcd822b3a0f",
+        "name": "Chili powder"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tbsp",
+        "ingredient_id": "c19134be-af1f-454e-aa7b-a205bf37d01e",
+        "name": "Coriander"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "pcs",
+        "ingredient_id": "c4ae6056-f056-4cab-96f3-cbaa831d5747",
+        "name": "All-purpose flour"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "g",
+        "ingredient_id": "9ef9133d-f9f0-4199-9d46-2e9d54a7242c",
+        "name": "Ghee"
+      }
+    ],
+    "tags": [
+      "lunch",
+      "vegetarian"
+    ],
+    "description": "Lemon Drizzle Cake — auto-generated detailed recipe for testing.",
+    "created_at": "2025-05-29T06:46:57.992741Z",
+    "prep_time_min": 14,
+    "title": "Lemon Drizzle Cake",
+    "steps": [
+      {
+        "text": "Place the baking tray (30x20 cm) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 1,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the measuring cup. mixing/baking using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 3,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 4,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 12
+      },
+      {
+        "text": "Add ingredients to the measuring cup. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 8
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 8,
+        "estimated_min": 5
+      }
+    ],
+    "difficulty": "Hard",
+    "cook_time_min": 21,
+    "recipe_id": "syn_rec_17",
+    "author_id": "user_2"
+  },
+  {
+    "servings": 1,
+    "ingredients": [
+      {
+        "quantity": "0.5",
+        "unit": "tbsp",
+        "ingredient_id": "0eaa8ca2-50dc-4b8d-b710-04516e5c5c1b",
+        "name": "Cumin"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tsp",
+        "ingredient_id": "276b11d9-aa2d-4b49-baec-04fc9a6e1a03",
+        "name": "Lemon"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "76d184fa-6755-4164-a553-491e9b802d00",
+        "name": "Cream"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tsp",
+        "ingredient_id": "190ae726-87fc-4724-ba3a-6531ac58962e",
+        "name": "Coconut milk"
+      },
+      {
+        "quantity": "1",
+        "unit": "ml",
+        "ingredient_id": "e42d485c-8b0b-4690-bdeb-7ace4ec6a905",
+        "name": "Cardamom"
+      }
+    ],
+    "tags": [
+      "international"
+    ],
+    "description": "Masala Dosa — auto-generated detailed recipe for testing.",
+    "created_at": "2025-06-12T06:46:57.992741Z",
+    "prep_time_min": 15,
+    "title": "Masala Dosa",
+    "steps": [
+      {
+        "text": "Place the wooden spatula (medium) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 3,
+        "estimated_min": 10
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 4,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 5,
+        "estimated_min": 2
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 7,
+        "estimated_min": 1
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 8,
+        "estimated_min": 5
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 23,
+    "recipe_id": "syn_rec_18",
+    "author_id": "user_37"
+  },
+  {
+    "servings": 6,
+    "ingredients": [
+      {
+        "quantity": "3",
+        "unit": "pcs",
+        "ingredient_id": "3ec37418-1392-4d14-a307-9aabcbaf4c8a",
+        "name": "Eggs"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "cup",
+        "ingredient_id": "96545a95-6d69-4f12-80bb-85b16a80f8f4",
+        "name": "Wheat flour"
+      },
+      {
+        "quantity": "3",
+        "unit": "pcs",
+        "ingredient_id": "391444ef-d99d-42d5-8a5c-528d315e13bf",
+        "name": "Pasta"
+      },
+      {
+        "quantity": "1",
+        "unit": "cup",
+        "ingredient_id": "9cb842e2-9327-49e7-be88-28384114e9ac",
+        "name": "Fish sauce"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tsp",
+        "ingredient_id": "36d5a4a4-5ace-4427-8392-d00aed583c6f",
+        "name": "Jaggery"
+      },
+      {
+        "quantity": "2",
+        "unit": "g",
+        "ingredient_id": "ba1bb2c9-4fa7-4981-b9e4-a7daff47799f",
+        "name": "Beef"
+      },
+      {
+        "quantity": "3",
+        "unit": "pcs",
+        "ingredient_id": "22774d6a-dc5c-4067-aafd-48e50943a520",
+        "name": "Chili powder"
+      },
+      {
+        "quantity": "2",
+        "unit": "g",
+        "ingredient_id": "1aeb92c0-4a30-4d56-8de1-af36f5e34381",
+        "name": "Vinegar"
+      }
+    ],
+    "tags": [
+      "spicy"
+    ],
+    "description": "Tomato Basil Soup — auto-generated detailed recipe for testing.",
+    "created_at": "2024-12-19T06:46:57.992741Z",
+    "prep_time_min": 16,
+    "title": "Tomato Basil Soup",
+    "steps": [
+      {
+        "text": "Place the silicone spatula (medium) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 3,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 4,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 11
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 6,
+        "estimated_min": 11
+      }
+    ],
+    "difficulty": "Easy",
+    "cook_time_min": 24,
+    "recipe_id": "syn_rec_19",
+    "author_id": "user_12"
+  },
+  {
+    "servings": 6,
+    "ingredients": [
+      {
+        "quantity": "0.5",
+        "unit": "tsp",
+        "ingredient_id": "8129908b-9b0c-4214-ab9f-c1c6503e3663",
+        "name": "Eggs"
+      },
+      {
+        "quantity": "3",
+        "unit": "tbsp",
+        "ingredient_id": "4da03749-2e33-47df-8f10-fcd749a45842",
+        "name": "Turmeric"
+      },
+      {
+        "quantity": "3",
+        "unit": "tsp",
+        "ingredient_id": "e7000135-d9bc-43cc-935e-6c6e1ccfe796",
+        "name": "Fish sauce"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "1122d100-d86a-461c-a6ac-f4bfcabc3a4d",
+        "name": "Ginger"
+      },
+      {
+        "quantity": "2",
+        "unit": "cup",
+        "ingredient_id": "566d26f1-5f65-42a2-998e-293a3f050bda",
+        "name": "Chicken"
+      }
+    ],
+    "tags": [
+      "comfort",
+      "international",
+      "breakfast"
+    ],
+    "description": "Chicken Alfredo Pasta — auto-generated detailed recipe for testing.",
+    "created_at": "2025-10-03T06:46:57.990737Z",
+    "prep_time_min": 21,
+    "title": "Chicken Alfredo Pasta",
+    "steps": [
+      {
+        "text": "Place the measuring cup (250 ml) on the stove and center it. Turn gas to LOW flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 1,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 4,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 6,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 6
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 8,
+        "estimated_min": 12
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 32,
+    "recipe_id": "syn_rec_2",
+    "author_id": "user_1"
+  },
+  {
+    "servings": 5,
+    "ingredients": [
+      {
+        "quantity": "0.5",
+        "unit": "tbsp",
+        "ingredient_id": "7cb2b83b-5292-4be7-80d1-d6c2738c251c",
+        "name": "Ginger"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tbsp",
+        "ingredient_id": "45de5c39-c98d-4a6d-ae7b-d734ce1fe0f2",
+        "name": "Oregano"
+      },
+      {
+        "quantity": "2",
+        "unit": "tsp",
+        "ingredient_id": "85cdd1e4-5a00-4f58-9dd3-d124d6ea180a",
+        "name": "Coriander"
+      },
+      {
+        "quantity": "1",
+        "unit": "pcs",
+        "ingredient_id": "fd503896-0af5-47eb-b013-ceee4989f44a",
+        "name": "Coconut milk"
+      },
+      {
+        "quantity": "3",
+        "unit": "cup",
+        "ingredient_id": "73fd72fe-cf49-44f0-aa37-85942480b3b4",
+        "name": "Cardamom"
+      },
+      {
+        "quantity": "3",
+        "unit": "tsp",
+        "ingredient_id": "611d13d1-2867-4efe-84c3-e30784eaf41f",
+        "name": "Coconut"
+      },
+      {
+        "quantity": "2",
+        "unit": "pcs",
+        "ingredient_id": "9bedbf39-8a76-4982-af42-1ff851df2259",
+        "name": "Chili powder"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "b9a16ae3-8c9a-45a1-b3d8-0a9c36e423a4",
+        "name": "Eggs"
+      }
+    ],
+    "tags": [
+      "dessert",
+      "quick",
+      "spicy"
+    ],
+    "description": "Cajun Jambalaya — auto-generated detailed recipe for testing.",
+    "created_at": "2024-12-09T06:46:57.992741Z",
+    "prep_time_min": 18,
+    "title": "Cajun Jambalaya",
+    "steps": [
+      {
+        "text": "Place the large kadhai (3 L) on the stove and center it. Turn gas to HIGH flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 1,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the measuring cup. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 5,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 3
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 7,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 8,
+        "estimated_min": 8
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 9,
+        "estimated_min": 7
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 28,
+    "recipe_id": "syn_rec_20",
+    "author_id": "user_25"
+  },
+  {
+    "servings": 2,
+    "ingredients": [
+      {
+        "quantity": "3",
+        "unit": "cup",
+        "ingredient_id": "ef22224c-eaae-421c-8b95-fb01d76efeec",
+        "name": "Beef"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "tsp",
+        "ingredient_id": "3b4212fe-ba9a-46d0-b6f0-af0d4b6aa1e7",
+        "name": "Eggs"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tsp",
+        "ingredient_id": "1dc8e562-d0b7-477e-bb14-ae7df7be939a",
+        "name": "Cardamom"
+      },
+      {
+        "quantity": "3",
+        "unit": "tbsp",
+        "ingredient_id": "708917a2-14fd-4783-bf93-adfb7f56ee02",
+        "name": "Rice"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "cup",
+        "ingredient_id": "0cdfbe5e-3a28-499d-a912-a5c4c66f7d23",
+        "name": "Olive oil"
+      },
+      {
+        "quantity": "2",
+        "unit": "ml",
+        "ingredient_id": "2d272522-5098-4732-a106-90a0f407a9aa",
+        "name": "Coriander"
+      }
+    ],
+    "tags": [
+      "comfort"
+    ],
+    "description": "Vegetable Stir-Fry Noodles — auto-generated detailed recipe for testing.",
+    "created_at": "2025-01-08T06:46:57.990737Z",
+    "prep_time_min": 15,
+    "title": "Vegetable Stir-Fry Noodles",
+    "steps": [
+      {
+        "text": "Place the non-stick frying pan (24 cm) on the stove and center it. Turn gas to LOW flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 1,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 2,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 3,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 5,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 6,
+        "estimated_min": 3
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 7,
+        "estimated_min": 1
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 23,
+    "recipe_id": "syn_rec_3",
+    "author_id": "user_21"
+  },
+  {
+    "servings": 4,
+    "ingredients": [
+      {
+        "quantity": "3",
+        "unit": "tbsp",
+        "ingredient_id": "d7ae4e8f-c038-4287-aadc-19e53746a51b",
+        "name": "Cumin"
+      },
+      {
+        "quantity": "1",
+        "unit": "g",
+        "ingredient_id": "1c000d56-4cbb-4a96-bee7-3d038ef69114",
+        "name": "Chicken"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "d53ce969-a013-4f0a-ac50-d0ccf11f499f",
+        "name": "Coconut milk"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "g",
+        "ingredient_id": "8e7ec9a6-c043-4f1f-b70e-456c57e9da1a",
+        "name": "Eggs"
+      },
+      {
+        "quantity": "2",
+        "unit": "tbsp",
+        "ingredient_id": "02e07c5d-3d6a-4cee-b28d-0f37c33c2534",
+        "name": "Lemon"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "g",
+        "ingredient_id": "005c1ca7-e286-42f6-98ea-453ff3174021",
+        "name": "Cream"
+      }
+    ],
+    "tags": [
+      "international",
+      "dinner"
+    ],
+    "description": "Beef Tacos — auto-generated detailed recipe for testing.",
+    "created_at": "2024-12-16T06:46:57.990737Z",
+    "prep_time_min": 22,
+    "title": "Beef Tacos",
+    "steps": [
+      {
+        "text": "Place the silicone spatula (medium) on the stove and center it. Turn gas to LOW flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 2,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 4,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the measuring cup. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 2
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the measuring cup. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 10
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 8,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 9,
+        "estimated_min": 4
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 10,
+        "estimated_min": 5
+      }
+    ],
+    "difficulty": "Easy",
+    "cook_time_min": 34,
+    "recipe_id": "syn_rec_4",
+    "author_id": "user_46"
+  },
+  {
+    "servings": 1,
+    "ingredients": [
+      {
+        "quantity": "2",
+        "unit": "cup",
+        "ingredient_id": "11ff5d17-d202-44ed-80e7-7bb6acbc815e",
+        "name": "Chili powder"
+      },
+      {
+        "quantity": "1",
+        "unit": "tbsp",
+        "ingredient_id": "fca21fb2-7711-4bdb-bc03-8d929c812b50",
+        "name": "Coriander"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tbsp",
+        "ingredient_id": "67cf206a-13d3-41c5-b426-2cd527563c32",
+        "name": "Cardamom"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "pcs",
+        "ingredient_id": "7fa5ef1b-7635-4a24-92c2-e62446e7b9c9",
+        "name": "Cinnamon"
+      }
+    ],
+    "tags": [
+      "international",
+      "dinner",
+      "comfort"
+    ],
+    "description": "Shakshuka — auto-generated detailed recipe for testing.",
+    "created_at": "2024-12-13T06:46:57.990737Z",
+    "prep_time_min": 13,
+    "title": "Shakshuka",
+    "steps": [
+      {
+        "text": "Place the mixing bowl (2 L) on the stove and center it. Turn gas to MEDIUM flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 2,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 3,
+        "estimated_min": 8
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 4,
+        "estimated_min": 12
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 5,
+        "estimated_min": 4
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 6,
+        "estimated_min": 9
+      }
+    ],
+    "difficulty": "Hard",
+    "cook_time_min": 20,
+    "recipe_id": "syn_rec_5",
+    "author_id": "user_2"
+  },
+  {
+    "servings": 5,
+    "ingredients": [
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "8ba42378-472c-4863-a5f5-2f6234d3530c",
+        "name": "Cream"
+      },
+      {
+        "quantity": "2",
+        "unit": "ml",
+        "ingredient_id": "e5eeb73c-3f08-41dd-9f09-5b3165164130",
+        "name": "Chili powder"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "433d034a-4dff-4009-9a67-0dd6405d4659",
+        "name": "Garlic"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "f3edbf09-0e80-466b-b669-007ee7c14d9c",
+        "name": "Lemon"
+      },
+      {
+        "quantity": "1",
+        "unit": "pcs",
+        "ingredient_id": "cf423a85-a825-4355-aad1-853eff3f18dd",
+        "name": "Coconut"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "23be5405-5feb-4f49-8bc0-41b1747aadf7",
+        "name": "Vinegar"
+      }
+    ],
+    "tags": [
+      "vegetarian",
+      "dinner",
+      "dessert"
+    ],
+    "description": "Pad Thai — auto-generated detailed recipe for testing.",
+    "created_at": "2025-11-12T06:46:57.991739Z",
+    "prep_time_min": 13,
+    "title": "Pad Thai",
+    "steps": [
+      {
+        "text": "Place the silicone spatula (medium) on the stove and center it. Turn gas to LOW flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 1,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the silicone spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 3,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 4,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 6,
+        "estimated_min": 2
+      },
+      {
+        "text": "Add ingredients to the wooden spatula. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 10
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 8,
+        "estimated_min": 10
+      }
+    ],
+    "difficulty": "Easy",
+    "cook_time_min": 19,
+    "recipe_id": "syn_rec_6",
+    "author_id": "user_29"
+  },
+  {
+    "servings": 6,
+    "ingredients": [
+      {
+        "quantity": "1.5",
+        "unit": "tbsp",
+        "ingredient_id": "62e6b157-b019-43be-bfe8-105c5a9e4e1d",
+        "name": "Tomato"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "pcs",
+        "ingredient_id": "4c288a37-eeef-405b-b0f1-f34432d2239e",
+        "name": "Cardamom"
+      },
+      {
+        "quantity": "2",
+        "unit": "pcs",
+        "ingredient_id": "f30bc6fb-fe58-40bd-8f99-385394b3ba63",
+        "name": "Cheese"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tsp",
+        "ingredient_id": "7719b8ff-6fd4-49b4-8138-54dc659af07b",
+        "name": "Milk"
+      },
+      {
+        "quantity": "1",
+        "unit": "g",
+        "ingredient_id": "e4eed29a-46b7-4b1c-a768-ed1d9fbbeea9",
+        "name": "Garlic"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "d0621ec3-8cb2-42a3-bb6c-ec955d604b94",
+        "name": "Soy sauce"
+      }
+    ],
+    "tags": [
+      "vegetarian",
+      "quick",
+      "dinner"
+    ],
+    "description": "Miso Ramen — auto-generated detailed recipe for testing.",
+    "created_at": "2025-03-10T06:46:57.991739Z",
+    "prep_time_min": 18,
+    "title": "Miso Ramen",
+    "steps": [
+      {
+        "text": "Place the mixing bowl (2 L) on the stove and center it. Turn gas to MEDIUM flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 1,
+        "estimated_min": 3
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 2,
+        "estimated_min": 11
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 3,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 6,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 8,
+        "estimated_min": 4
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 9,
+        "estimated_min": 7
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 27,
+    "recipe_id": "syn_rec_7",
+    "author_id": "user_22"
+  },
+  {
+    "servings": 5,
+    "ingredients": [
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "e307310e-2dc5-4403-b5bc-4884d26b5451",
+        "name": "Ginger"
+      },
+      {
+        "quantity": "3",
+        "unit": "ml",
+        "ingredient_id": "f9406a52-deb9-41dc-8036-af3263dca118",
+        "name": "Ghee"
+      },
+      {
+        "quantity": "1.5",
+        "unit": "g",
+        "ingredient_id": "59d5e0ac-852c-473d-8ebd-dc81591124c6",
+        "name": "Rice flour"
+      },
+      {
+        "quantity": "2",
+        "unit": "tbsp",
+        "ingredient_id": "0331dff1-77bc-40f3-acef-7022d28e0647",
+        "name": "Turmeric"
+      },
+      {
+        "quantity": "1",
+        "unit": "ml",
+        "ingredient_id": "4efa01c3-2046-4974-a9ce-d7d215976e84",
+        "name": "Sugar"
+      },
+      {
+        "quantity": "2",
+        "unit": "ml",
+        "ingredient_id": "6080f9d7-1964-426b-9254-03904a39dc33",
+        "name": "Oregano"
+      },
+      {
+        "quantity": "1",
+        "unit": "ml",
+        "ingredient_id": "999b7ef9-9709-41d0-b9b4-cda6c1bd6133",
+        "name": "Noodles"
+      },
+      {
+        "quantity": "0.5",
+        "unit": "tbsp",
+        "ingredient_id": "885923ce-0baf-493b-a559-eb4dc4315905",
+        "name": "Tomato"
+      }
+    ],
+    "tags": [
+      "dinner",
+      "spicy"
+    ],
+    "description": "Greek Salad — auto-generated detailed recipe for testing.",
+    "created_at": "2025-05-12T06:46:57.991739Z",
+    "prep_time_min": 21,
+    "title": "Greek Salad",
+    "steps": [
+      {
+        "text": "Place the measuring cup (250 ml) on the stove and center it. Turn gas to LOW flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 1,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 3,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 4,
+        "estimated_min": 1
+      },
+      {
+        "text": "Add ingredients to the mixing bowl. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 5,
+        "estimated_min": 7
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 6,
+        "estimated_min": 12
+      },
+      {
+        "text": "Add ingredients to the steamer pot. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 7,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the large kadhai. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 8,
+        "estimated_min": 12
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 9,
+        "estimated_min": 6
+      }
+    ],
+    "difficulty": "Easy",
+    "cook_time_min": 32,
+    "recipe_id": "syn_rec_8",
+    "author_id": "user_39"
+  },
+  {
+    "servings": 3,
+    "ingredients": [
+      {
+        "quantity": "1.5",
+        "unit": "cup",
+        "ingredient_id": "3908dfd9-2159-4120-8a42-af700e34f45e",
+        "name": "Coconut milk"
+      },
+      {
+        "quantity": "100",
+        "unit": "g",
+        "ingredient_id": "9237a420-603a-44d8-af08-0910549383a8",
+        "name": "Pork"
+      },
+      {
+        "quantity": "3",
+        "unit": "cup",
+        "ingredient_id": "70a987dc-5fe0-483e-acff-28bd3529a859",
+        "name": "Bell pepper"
+      },
+      {
+        "quantity": "3",
+        "unit": "ml",
+        "ingredient_id": "afb37463-1208-448c-a158-bbebca28d6af",
+        "name": "Cheese"
+      },
+      {
+        "quantity": "3",
+        "unit": "ml",
+        "ingredient_id": "d64fd16e-094d-4847-befd-47254e3e4f88",
+        "name": "Tomato"
+      }
+    ],
+    "tags": [
+      "dessert"
+    ],
+    "description": "Falafel Wrap — auto-generated detailed recipe for testing.",
+    "created_at": "2025-08-23T06:46:57.991739Z",
+    "prep_time_min": 22,
+    "title": "Falafel Wrap",
+    "steps": [
+      {
+        "text": "Place the measuring cup (250 ml) on the stove and center it. Turn gas to MEDIUM flame and wait 20 seconds. Measure listed ingredients using measuring cups and keep them in order on the counter. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 1,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: test a small sample for doneness before proceeding.",
+        "step_no": 2,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the measuring cup. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 3,
+        "estimated_min": 5
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 4,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain LOW flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 5,
+        "estimated_min": 9
+      },
+      {
+        "text": "Add ingredients to the baking tray. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 6,
+        "estimated_min": 12
+      },
+      {
+        "text": "Add ingredients to the non-stick frying pan. Stir or cook using a wooden or silicone spatula. Maintain HIGH flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 7,
+        "estimated_min": 6
+      },
+      {
+        "text": "Add ingredients to the saucepan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 8,
+        "estimated_min": 4
+      },
+      {
+        "text": "Add ingredients to the sheet pan. Stir or cook using a wooden or silicone spatula. Maintain MEDIUM flame and stir in clockwise motions for 20–60 seconds. Check texture every 30 seconds. Micro-check: mixture should be homogenous and free of dry lumps.",
+        "step_no": 9,
+        "estimated_min": 5
+      },
+      {
+        "text": "Turn off the gas. Wait 30 seconds then remove the utensil using heat-resistant gloves. Transfer finished food to a clean serving plate placed 30 cm away from the stove. Let cool for 1-3 minutes before serving. Micro-check: if mixture reduces too quickly, add 1 tbsp water and reduce flame to LOW.",
+        "step_no": 10,
+        "estimated_min": 10
+      }
+    ],
+    "difficulty": "Medium",
+    "cook_time_min": 34,
+    "recipe_id": "syn_rec_9",
+    "author_id": "user_24"
+  }
+]

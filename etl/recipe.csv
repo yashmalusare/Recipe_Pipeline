@@ -1,0 +1,22 @@
+recipe_id,title,description,servings,prep_time_min,cook_time_min,difficulty,tags,author_id,created_at
+r_ukadiche_modak_001,Ukadiche Modak,Traditional Maharashtrian steamed sweet dumplings made with rice flour and coconut-jaggery filling.,10,25,20,Medium,maharashtrian|festival|sweet|steam,user_yash,2025-11-20T09:00:00+05:30
+syn_rec_1,Classic Margherita Pizza,Classic Margherita Pizza — auto-generated detailed recipe for testing.,3,19,28,Hard,breakfast|dinner,user_8,2025-10-08T06:46:57.990737Z
+syn_rec_10,Spanish Tortilla,Spanish Tortilla — auto-generated detailed recipe for testing.,5,14,21,Hard,comfort,user_2,2025-02-20T06:46:57.991739Z
+syn_rec_11,Pancakes with Maple Syrup,Pancakes with Maple Syrup — auto-generated detailed recipe for testing.,5,17,26,Easy,dessert|comfort,user_40,2024-12-31T06:46:57.991739Z
+syn_rec_12,French Omelette,French Omelette — auto-generated detailed recipe for testing.,4,12,19,Medium,dinner|international,user_33,2025-05-06T06:46:57.991739Z
+syn_rec_13,Chicken Biryani,Chicken Biryani — auto-generated detailed recipe for testing.,6,11,16,Medium,breakfast|dessert|lunch,user_7,2025-02-03T06:46:57.991739Z
+syn_rec_14,Veggie Burrito,Veggie Burrito — auto-generated detailed recipe for testing.,1,13,20,Easy,quick,user_38,2024-12-18T06:46:57.991739Z
+syn_rec_15,Sushi Rolls,Sushi Rolls — auto-generated detailed recipe for testing.,4,10,16,Hard,vegetarian|dessert|lunch,user_5,2025-04-17T06:46:57.991739Z
+syn_rec_16,Chocolate Brownies,Chocolate Brownies — auto-generated detailed recipe for testing.,6,21,31,Medium,breakfast,user_42,2025-07-21T06:46:57.991739Z
+syn_rec_17,Lemon Drizzle Cake,Lemon Drizzle Cake — auto-generated detailed recipe for testing.,2,14,21,Hard,lunch|vegetarian,user_2,2025-05-29T06:46:57.992741Z
+syn_rec_18,Masala Dosa,Masala Dosa — auto-generated detailed recipe for testing.,1,15,23,Medium,international,user_37,2025-06-12T06:46:57.992741Z
+syn_rec_19,Tomato Basil Soup,Tomato Basil Soup — auto-generated detailed recipe for testing.,6,16,24,Easy,spicy,user_12,2024-12-19T06:46:57.992741Z
+syn_rec_2,Chicken Alfredo Pasta,Chicken Alfredo Pasta — auto-generated detailed recipe for testing.,6,21,32,Medium,comfort|international|breakfast,user_1,2025-10-03T06:46:57.990737Z
+syn_rec_20,Cajun Jambalaya,Cajun Jambalaya — auto-generated detailed recipe for testing.,5,18,28,Medium,dessert|quick|spicy,user_25,2024-12-09T06:46:57.992741Z
+syn_rec_3,Vegetable Stir-Fry Noodles,Vegetable Stir-Fry Noodles — auto-generated detailed recipe for testing.,2,15,23,Medium,comfort,user_21,2025-01-08T06:46:57.990737Z
+syn_rec_4,Beef Tacos,Beef Tacos — auto-generated detailed recipe for testing.,4,22,34,Easy,international|dinner,user_46,2024-12-16T06:46:57.990737Z
+syn_rec_5,Shakshuka,Shakshuka — auto-generated detailed recipe for testing.,1,13,20,Hard,international|dinner|comfort,user_2,2024-12-13T06:46:57.990737Z
+syn_rec_6,Pad Thai,Pad Thai — auto-generated detailed recipe for testing.,5,13,19,Easy,vegetarian|dinner|dessert,user_29,2025-11-12T06:46:57.991739Z
+syn_rec_7,Miso Ramen,Miso Ramen — auto-generated detailed recipe for testing.,6,18,27,Medium,vegetarian|quick|dinner,user_22,2025-03-10T06:46:57.991739Z
+syn_rec_8,Greek Salad,Greek Salad — auto-generated detailed recipe for testing.,5,21,32,Easy,dinner|spicy,user_39,2025-05-12T06:46:57.991739Z
+syn_rec_9,Falafel Wrap,Falafel Wrap — auto-generated detailed recipe for testing.,3,22,34,Medium,dessert,user_24,2025-08-23T06:46:57.991739Z

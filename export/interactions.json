@@ -1,0 +1,170 @@
+[
+  {
+    "cook_attempts": 1,
+    "avg_rating": 4.05,
+    "views": 211,
+    "ratings_count": 2,
+    "recipe_id": "r_ukadiche_modak_001",
+    "likes": 7
+  },
+  {
+    "cook_attempts": 1,
+    "avg_rating": 4.4,
+    "views": 467,
+    "ratings_count": 1,
+    "recipe_id": "syn_rec_1",
+    "likes": 25
+  },
+  {
+    "cook_attempts": 3,
+    "avg_rating": 3.97,
+    "views": 122,
+    "ratings_count": 4,
+    "recipe_id": "syn_rec_10",
+    "likes": 6
+  },
+  {
+    "cook_attempts": 1,
+    "avg_rating": null,
+    "views": 288,
+    "ratings_count": 0,
+    "recipe_id": "syn_rec_11",
+    "likes": 1
+  },
+  {
+    "cook_attempts": 0,
+    "avg_rating": 4.6,
+    "views": 125,
+    "ratings_count": 1,
+    "recipe_id": "syn_rec_12",
+    "likes": 1
+  },
+  {
+    "cook_attempts": 8,
+    "avg_rating": 4.0,
+    "views": 408,
+    "ratings_count": 4,
+    "recipe_id": "syn_rec_13",
+    "likes": 23
+  },
+  {
+    "cook_attempts": 1,
+    "avg_rating": 4.2,
+    "views": 24,
+    "ratings_count": 1,
+    "recipe_id": "syn_rec_14",
+    "likes": 2
+  },
+  {
+    "cook_attempts": 20,
+    "avg_rating": 4.22,
+    "views": 321,
+    "ratings_count": 19,
+    "recipe_id": "syn_rec_15",
+    "likes": 42
+  },
+  {
+    "cook_attempts": 6,
+    "avg_rating": 4.05,
+    "views": 92,
+    "ratings_count": 2,
+    "recipe_id": "syn_rec_16",
+    "likes": 13
+  },
+  {
+    "cook_attempts": 1,
+    "avg_rating": 4.5,
+    "views": 240,
+    "ratings_count": 1,
+    "recipe_id": "syn_rec_17",
+    "likes": 4
+  },
+  {
+    "cook_attempts": 1,
+    "avg_rating": 4.13,
+    "views": 340,
+    "ratings_count": 3,
+    "recipe_id": "syn_rec_18",
+    "likes": 10
+  },
+  {
+    "cook_attempts": 9,
+    "avg_rating": 4.53,
+    "views": 335,
+    "ratings_count": 4,
+    "recipe_id": "syn_rec_19",
+    "likes": 35
+  },
+  {
+    "cook_attempts": 4,
+    "avg_rating": null,
+    "views": 152,
+    "ratings_count": 0,
+    "recipe_id": "syn_rec_2",
+    "likes": 13
+  },
+  {
+    "cook_attempts": 5,
+    "avg_rating": 4.37,
+    "views": 139,
+    "ratings_count": 3,
+    "recipe_id": "syn_rec_20",
+    "likes": 12
+  },
+  {
+    "cook_attempts": 0,
+    "avg_rating": 3.7,
+    "views": 22,
+    "ratings_count": 1,
+    "recipe_id": "syn_rec_3",
+    "likes": 0
+  },
+  {
+    "cook_attempts": 1,
+    "avg_rating": 4.2,
+    "views": 412,
+    "ratings_count": 2,
+    "recipe_id": "syn_rec_4",
+    "likes": 21
+  },
+  {
+    "cook_attempts": 3,
+    "avg_rating": null,
+    "views": 68,
+    "ratings_count": 0,
+    "recipe_id": "syn_rec_5",
+    "likes": 9
+  },
+  {
+    "cook_attempts": 2,
+    "avg_rating": null,
+    "views": 120,
+    "ratings_count": 0,
+    "recipe_id": "syn_rec_6",
+    "likes": 5
+  },
+  {
+    "cook_attempts": 6,
+    "avg_rating": 4.13,
+    "views": 136,
+    "ratings_count": 3,
+    "recipe_id": "syn_rec_7",
+    "likes": 17
+  },
+  {
+    "cook_attempts": 3,
+    "avg_rating": null,
+    "views": 185,
+    "ratings_count": 0,
+    "recipe_id": "syn_rec_8",
+    "likes": 14
+  },
+  {
+    "cook_attempts": 17,
+    "avg_rating": 4.08,
+    "views": 402,
+    "ratings_count": 24,
+    "recipe_id": "syn_rec_9",
+    "likes": 39
+  }
+]
